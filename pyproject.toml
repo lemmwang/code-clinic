@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "code-clinic"
+version = "0.1.0"
+description = "给代码做一次体检：圈复杂度是血压，测试密度是骨密度，异常防护是肝功能。"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "lemm" }]
+keywords = ["cli", "static-analysis", "health", "joke", "体检"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Environment :: Console",
+    "Topic :: Software Development :: Quality Assurance",
+]
+
+[project.scripts]
+codeclinic = "codeclinic.cli:main"
+
+[tool.setuptools]
+packages = ["codeclinic"]
